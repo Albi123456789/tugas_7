@@ -3,7 +3,7 @@
     <th>NAMA</th>
 <?php
 $i = 1;
-while ($i < 1000) {
+while ($i < 500) {
  echo "
     <tr>
         <td>".$i."</td>
